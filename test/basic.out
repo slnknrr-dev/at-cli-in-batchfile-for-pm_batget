@@ -1,0 +1,17 @@
+ok at registers a job
+atq: 2099-12-31 21:30 z
+echo from at
+ok the task exists
+atrm: 0
+ok the task is gone
+atrm again: 1
+at 9pm 01.02.2099: 2099-02-01 21:00
+Can't schedule a job in the past
+at in the past: 1
+Garbled time
+at 25:00: 1
+Garbled time
+at soon: 1
+Cannot open input file nosuch.txt: No such file or directory
+at -f nosuch.txt: 1
+at (banix at) 0.1.0

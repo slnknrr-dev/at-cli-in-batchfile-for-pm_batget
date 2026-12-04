@@ -1,0 +1,18 @@
+name: release
+
+# Checks, builds and, when version in README.md is new, releases this package.
+# The steps live in slnknrr-dev/batget-batchfile-repos/.github/workflows/package.yml.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    uses: slnknrr-dev/batget-batchfile-repos/.github/workflows/package.yml@main
+    secrets: inherit
